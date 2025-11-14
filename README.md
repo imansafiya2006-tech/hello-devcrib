@@ -10,4 +10,5 @@ It focuses on clean design,using soft colors and basic hover effects.
 *HTML
 *CSS
 VS Code.
-check out the live project here 
+check out the live project here :https://imansafiya2006-tech.github.io/hello-devcrib/
+
